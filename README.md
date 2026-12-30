@@ -117,9 +117,6 @@ A telemedicine application developed as part of my HTL graduation project.
 - Bash Scripting
 - Docker
 - Docker Compose
-- CI/CD
-- Jenkins
-- Kubernetes
 - SSH & Remote Access
 
 **Networking & IT**
