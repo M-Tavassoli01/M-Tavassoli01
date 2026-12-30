@@ -38,7 +38,43 @@ I work with Java, Spring Boot, REST APIs and relational databases, while expandi
 I enjoy exploring new technologies, building independent projects and understanding how software systems work, from frontend interfaces to backend services and deployment.
 
 **My goal:** To grow as a Software Developer, contribute to real-world projects and continuously develop my skills in modern software engineering and AI.
+## 🚀 Featured Projects
 
+### ☁️ Nextcloud Private Cloud
+**Linux · Networking · Server Administration**
+
+Personal project focused on self-hosted cloud infrastructure.
+
+- Setting up and configuring a Nextcloud environment.
+- Managing users, permissions and shared files.
+- Exploring Linux server administration.
+- Configuring network settings and access permissions.
+
+### 🍽️ DishlyApp
+**CRUD Application | Vue.js · Quasar · JSON Server**
+
+A frontend recipe management application built with Vue.js and Quasar, using JSON Server as a mock REST API and a JSON file-based database.
+
+- Create, read, update and delete (CRUD) recipes.
+- Build interactive user interfaces with Vue.js and Quasar.
+- Handle application data through REST API requests.
+- Use JSON Server as a lightweight backend simulation.
+
+### 🏥 mediConnect
+**HTL Graduation Project | Java · Spring Boot · Vue.js · MySQL · Docker**
+
+A telemedicine application developed as part of my HTL graduation project.
+
+- Backend development with Java and Spring Boot, using Maven for dependency management and builds
+- Frontend development with Vue.js
+- MySQL database integration with the Spring Boot backend
+- Docker containerization and Cloudflare configuration for deployment
+- REST API communication between the frontend and backend
+- MQTT communication between the ESP32-C6 device and backend
+- Integration of pulse and SpO₂ sensors with the ESP32-C6
+- Health measurement validation, storage, and threshold-based alerts
+- Collaborative software development in a two-person team
+  
 ## 🛠️ Technical Skills
 
 **Backend Development**
@@ -74,6 +110,7 @@ I enjoy exploring new technologies, building independent projects and understand
 - SQL Transactions
 - Indexes
 - DCL & Access Permissions
+- Software licensing fundamentals, including open-source licenses and compliance
 
 **DevOps & Infrastructure**
 - Linux
@@ -99,50 +136,6 @@ I enjoy exploring new technologies, building independent projects and understand
 - Scrum
 - Agile Project Management
 - Ticket Management
-
-## 🚀 Projects & Practical Experience
-
-### 🏥 Telemedicine System
-**HTL Graduation Project | Java · Spring Boot · REST APIs**
-
-Currently contributing to a software development project in the field of telemedicine.
-
-- Backend development with Java and Spring Boot.
-- Working with REST APIs and communication between software components.
-- Exploring encryption and decryption processes.
-- Understanding backend architectures and data exchange.
-- Working with deployment and application delivery.
-- Analyzing and implementing technical requirements.
-
-### 🤖 AI Agents & Workflow Development
-**Python · LangGraph · MCP**
-
-Independent learning and experimentation with modern AI development.
-
-- Exploring stateful AI agents and workflows using LangGraph.
-- Experimenting with multi-agent architectures.
-- Working with MCP and AI-powered development environments.
-- Exploring workflow evaluation, testing and debugging.
-
-### ☁️ Nextcloud Private Cloud
-**Linux · Networking · Server Administration**
-
-Personal project focused on self-hosted cloud infrastructure.
-
-- Setting up and configuring a Nextcloud environment.
-- Managing users, permissions and shared files.
-- Exploring Linux server administration.
-- Configuring network settings and access permissions.
-
-### 🌐 Web Development Projects
-**HTML · CSS/SASS · JavaScript · Vue.js · Quasar**
-
-Independent projects and practical web development experience.
-
-- Developing responsive web interfaces.
-- Exploring modern frontend frameworks.
-- Working with GSAP and interactive animations.
-- Applying structured CSS methodologies such as BEM.
 
 ## 🎓 Education
 
